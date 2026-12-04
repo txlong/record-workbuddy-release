@@ -18,14 +18,14 @@
       "release": {
         "hash": "",
         "name": "",
-        "productVersion": "5.11.3.43806934",
-        "sha256hash": "0e3764bb07c868a31ea367903bdbfc432a19578ab80b0e5563e01507d74355c7",
+        "productVersion": "5.12.3.45538627",
+        "sha256hash": "bbee02fb98fe1b248ab2e4a5ae955b82113ee33eca3995eb745b04699a5d2dd9",
         "supportsFastUpdate": false,
-        "timestamp": 1794530134,
-        "url": "https://download.codebuddy.cn/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.11.3.43806934-ecace0f7.zip",
-        "version": "5.11.3.43806934"
+        "timestamp": 1796261827,
+        "url": "https://download.codebuddy.cn/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.12.3.45538627-ecf7b820.zip",
+        "version": "5.12.3.45538627"
       },
-      "releaseKey": "workbuddy-darwin-x64|sha256:0e3764bb07c868a31ea367903bdbfc432a19578ab80b0e5563e01507d74355c7",
+      "releaseKey": "workbuddy-darwin-x64|sha256:bbee02fb98fe1b248ab2e4a5ae955b82113ee33eca3995eb745b04699a5d2dd9",
       "source": "https://www.codebuddy.cn/v2/update?platform=workbuddy-darwin-x64"
     },
     "workbuddy-win32-x64-user": {
@@ -43,5 +43,5 @@
       "source": "https://www.codebuddy.cn/v2/update?platform=workbuddy-win32-x64-user"
     }
   },
-  "recordedAt": "2026-12-04T07:44:23Z"
+  "recordedAt": "2026-12-04T16:51:17Z"
 }
