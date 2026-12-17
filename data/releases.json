@@ -2463,5 +2463,56 @@
     },
     "releaseKey": "workbuddy-win32-x64-user|sha256:81de6aa9598cd65f5f3456553d17e80184ed20d0fbd8fb247dace64d967c3131",
     "source": "https://www.codebuddy.cn/v2/update?platform=workbuddy-win32-x64-user"
+  },
+  {
+    "firstSeenAt": "2026-12-17T19:39:07Z",
+    "lastSeenAt": "2026-12-17T19:39:07Z",
+    "platform": "workbuddy-darwin-arm64",
+    "release": {
+      "hash": "",
+      "name": "",
+      "productVersion": "5.13.2.46730741",
+      "sha256hash": "592db627ec2556c658622c3310b9d7a5eb95ea3b6d06b108d6f108793e04da6b",
+      "supportsFastUpdate": false,
+      "timestamp": 1797453941,
+      "url": "https://download.codebuddy.cn/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.13.2.46730741-396a5079.zip",
+      "version": "5.13.2.46730741"
+    },
+    "releaseKey": "workbuddy-darwin-arm64|sha256:592db627ec2556c658622c3310b9d7a5eb95ea3b6d06b108d6f108793e04da6b",
+    "source": "https://www.codebuddy.cn/v2/update?platform=workbuddy-darwin-arm64"
+  },
+  {
+    "firstSeenAt": "2026-12-17T19:39:07Z",
+    "lastSeenAt": "2026-12-17T19:39:07Z",
+    "platform": "workbuddy-darwin-x64",
+    "release": {
+      "hash": "",
+      "name": "",
+      "productVersion": "5.13.2.46730741",
+      "sha256hash": "44b1331f9d64ead130cf9fe5b682133ff8a33a7106794de6dbadd211a3197dde",
+      "supportsFastUpdate": false,
+      "timestamp": 1797453941,
+      "url": "https://download.codebuddy.cn/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.13.2.46730741-396a5079.zip",
+      "version": "5.13.2.46730741"
+    },
+    "releaseKey": "workbuddy-darwin-x64|sha256:44b1331f9d64ead130cf9fe5b682133ff8a33a7106794de6dbadd211a3197dde",
+    "source": "https://www.codebuddy.cn/v2/update?platform=workbuddy-darwin-x64"
+  },
+  {
+    "firstSeenAt": "2026-12-17T19:39:07Z",
+    "lastSeenAt": "2026-12-17T19:39:07Z",
+    "platform": "workbuddy-win32-x64-user",
+    "release": {
+      "hash": "",
+      "name": "",
+      "productVersion": "5.13.2.46730741",
+      "sha256hash": "b0d42262b1c6f0bdc6a87ec09c2af24e4b792c8027da1dd281064292045c110b",
+      "supportsFastUpdate": false,
+      "timestamp": 1797453941,
+      "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.13.2.46730741-396a5079.exe",
+      "version": "5.13.2.46730741"
+    },
+    "releaseKey": "workbuddy-win32-x64-user|sha256:b0d42262b1c6f0bdc6a87ec09c2af24e4b792c8027da1dd281064292045c110b",
+    "source": "https://www.codebuddy.cn/v2/update?platform=workbuddy-win32-x64-user"
   }
 ]
